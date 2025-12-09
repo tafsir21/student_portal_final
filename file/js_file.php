@@ -1,0 +1,1 @@
+<script src="<?php echo $lib_url?>/js/bootstrap.js"></script>
